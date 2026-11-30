@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "physics_pro",
+  "version": "${version}",
+  "name": "Physics Pro (Fabric port)",
+  "description": "Ragdoll physics for the player and tumbling item physics. Unofficial Java port of the Bedrock add-on 'Physics Pro' by Nexoriz / Team Workbench.",
+  "authors": ["Port of work by Nexoriz / Team Workbench"],
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.physicspro.PhysicsProMod"]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "minecraft": "26.3.*",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
